@@ -115,17 +115,17 @@ python3 weat/weat.py \
 
 ## What is where
 
-| Path                         | Contents                                                                 |
-| ---                          | ---                                                                      |
-| `model/`                     | Training and inference scripts, training configs and the 15 prompts       |
-| `data/bias_analysis/`        | Judge prompt, scoring and analysis scripts, scores and validation studies |
-| `data/gt_hb/`                | How the 76 high-bias sources were chosen                                 |
-| `data/gt_r76/`               | Control experiment with 76 randomly chosen sources                       |
-| `data/full_download_scripts/` | Corpus download scripts                                                 |
-| `weat/`                      | WEAT code, word sets and results                                         |
-| `ner/`                       | Early test of hiding names in articles; not used in the paper            |
-| `paper/`                     | Paper source, figures, poster and slides                                 |
-| `info/`                      | Working notes and the original design, which differ from the final paper  |
+| Path                          | Contents                                                                  |
+| ---                           | ---                                                                       |
+| `model/`                      | Training and inference scripts, training configs and the 15 prompts       |
+| `data/bias_analysis/`         | Judge prompt, scoring and analysis scripts, scores and validation studies |
+| `data/gt_hb/`                 | How the 76 high-bias sources were chosen                                  |
+| `data/gt_r76/`                | Control experiment with 76 randomly chosen sources                        |
+| `data/full_download_scripts/` | Corpus download scripts                                                   |
+| `weat/`                       | WEAT code, word sets and results                                          |
+| `ner/`                        | Early test of hiding names in articles; not used in the paper             |
+| `paper/`                      | Paper source, figures, poster and slides                                  |
+| `info/`                       | Working notes and the original design, which differ from the final paper  |
 
 In `paper/`, `paper_emnlp` is the published version and `paper_arxiv` is a preprint variant.
 
